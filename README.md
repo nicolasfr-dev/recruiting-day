@@ -13,3 +13,13 @@ Um validador de carteiras de criptomoedas, que verifica se o endereço é válid
 Um verificador de senhas, que classifica senhas em três níveis de força (fraca, mediana e forte) com base na presença de letras, números e símbolos.
 
 O objetivo do projeto é demonstrar lógica de programação aplicada em casos reais do dia a dia: finanças, blockchain e segurança.
+
+Carteira e transações: 
+{
+  "endereco": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+  "transacoes": [
+    { "id": 2, "valor": 2.0, "moeda": "ETH" },
+    { "id": 3, "valor": 1.2, "moeda": "BTC" },
+    { "id": 1, "valor": 0.5, "moeda": "BTC" }
+  ]
+}

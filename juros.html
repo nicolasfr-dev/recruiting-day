@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Juros Compostos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Desafio Fintech Web 3.0</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="juros.html">Juros Compostos</a></li>
+        <li><a href="carteira.html">Carteira Cripto</a></li>
+        <li><a href="senha.html">Verificador de Senha</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <h2>Simulador de Juros Compostos</h2>
+  <form onsubmit="calcularJuros(event)">
+    <label>Capital inicial: <input type="number" id="capital" required></label>
+    <label>Taxa de juros (%): <input type="number" id="taxa" required></label>
+    <label>Tempo (meses): <input type="number" id="tempo" required></label>
+    <button type="submit">Calcular</button>
+  </form>
+  <p id="resultado"></p>
+</body>
+</html>

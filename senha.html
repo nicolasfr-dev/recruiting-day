@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Verificador de Senhas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Projeto Utilitários JS</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="juros.html">Juros Compostos</a></li>
+        <li><a href="carteira.html">Carteira Cripto</a></li>
+        <li><a href="senha.html">Verificador de Senha</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <h2>Verificador de Senha</h2>
+  <form onsubmit="verificarSenhaForm(event)">
+    <label>Senha: <input type="password" id="senhaInput" required></label>
+    <button type="submit">Verificar</button>
+  </form>
+  <p id="senhaResultado"></p>
+</body>
+</html>
